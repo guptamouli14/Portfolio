@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Premium portfolio website for Mouli Gupta, an AI & ML undergraduate focused on software engineering, research, and design."
+    />
+    <title>Mouli Gupta | AI & ML Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loading-screen" aria-hidden="true">
+      <div class="loading-ring"></div>
+      <p>Preparing experience</p>
+    </div>
+
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <canvas id="background-canvas" aria-hidden="true"></canvas>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a href="#home" class="brand">Mouli</a>
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#skills">Skills</a>
+          <a href="#beyond">Beyond Code</a>
+          <a href="#design">Design</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section id="home" class="hero section-shell">
+        <div class="hero-copy reveal fade-up">
+          <p class="eyebrow">Hello, I’m</p>
+          <h1>Mouli Gupta</h1>
+          <div class="typing-row">
+            <span class="typing-label">AI & ML Undergraduate</span>
+            <span class="typewriter" id="typewriter">Software Engineer</span>
+          </div>
+          <p class="hero-description">
+            I’m a third-year B.Tech CSE student specializing in AI & ML at VIT Chennai, driven by research,
+            software engineering, and thoughtful product design.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="Resume.pdf" target="_blank" rel="noreferrer">Download Resume</a>
+            <a class="btn btn-ghost" href="#projects">Explore Work</a>
+          </div>
+          <div class="hero-badges">
+            <span class="status-pill"><span class="status-dot"></span>Currently exploring Agentic AI</span>
+            <span class="status-pill"><span class="status-dot"></span>Available for internships</span>
+          </div>
+          <div class="social-row">
+            <a href="https://www.github.com/guptamouli14" target="_blank" rel="noreferrer" aria-label="GitHub">GitHub</a>
+            <a href="https://www.linkedin.com/in/guptamouli14/" target="_blank" rel="noreferrer" aria-label="LinkedIn">LinkedIn</a>
+            <a href="mailto:guptamouli14@gmail.com" aria-label="Email">Email</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal fade-left">
+          <div class="profile-ring">
+            <img src="assets/profile.svg" alt="Portrait illustration of Mouli Gupta" />
+          </div>
+          <div class="floating-badge">Research • Design • Build</div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <section id="about" class="section-shell about-section">
+        <div class="about-grid">
+          <div class="about-image reveal fade-right">
+            <div class="about-card glass-card">
+              <img src="assets/profile.svg" alt="Mouli Gupta in a polished portrait style" />
+            </div>
+          </div>
+
+          <div class="about-content reveal fade-up">
+            <p class="eyebrow">About</p>
+            <h2>Building with curiosity, precision, and a systems mindset.</h2>
+            <p>
+              I’m an AI & ML undergraduate with a strong interest in building intelligent systems, solving real-world problems,
+              and creating polished digital experiences. My work blends machine learning research, software engineering, design, and leadership.
+            </p>
+            <p>
+              I’ve worked on hybrid NLP models, computer vision pipelines, embedded automation, and research-driven prediction systems,
+              while maintaining a 9.34 CGPA and contributing through leadership and collaborative projects.
+            </p>
+
+            <div class="stats-grid">
+              <article class="stat-card">
+                <strong class="counter" data-target="9.35">0</strong>
+                <span>CGPA</span>
+              </article>
+              <article class="stat-card">
+                <strong class="counter" data-target="4">0</strong>
+                <span>Projects</span>
+              </article>
+              <article class="stat-card">
+                <strong class="counter" data-target="1">0</strong>
+                <span>Research Paper</span>
+              </article>
+              <article class="stat-card">
+                <strong class="counter" data-target="1">0</strong>
+                <span>Leadership Role</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section-shell projects-shell">
+        <div class="section-heading reveal fade-up">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work with depth and intent.</h2>
+        </div>
+
+        <div class="project-stack">
+          <article class="project-card glass-card reveal fade-right">
+            <div class="project-icon">🧠</div>
+            <div class="project-body">
+              <h3>Fake News Detection</h3>
+              <p>Built a hybrid BERT + GNN framework with LIME and SHAP to interpret model decisions on the ISOT dataset, achieving 94.5% accuracy.</p>
+              <div class="tag-row">
+                <span>BERT</span><span>GNN</span><span>LIME</span><span>SHAP</span>
+              </div>
+              <div class="metric-row">
+                <span>94.5% Accuracy</span>
+              </div>
+              <a class="text-link" href="#contact">View Project</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal fade-left">
+            <div class="project-icon">🌧️</div>
+            <div class="project-body">
+              <h3>PINN Flood Prediction</h3>
+              <p>Developed a hydrological flood and landslide prediction component using Physics-Informed Neural Networks and XGBoost, with a research paper under review.</p>
+              <div class="tag-row">
+                <span>PINN</span><span>XGBoost</span><span>Research</span>
+              </div>
+              <div class="metric-row">
+                <span>R² 0.8000</span><span>F1 0.7217</span><span>ROC-AUC 0.9235</span>
+              </div>
+              <a class="text-link" href="#contact">View Project</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal fade-right">
+            <div class="project-icon">🩺</div>
+            <div class="project-body">
+              <h3>Uterus Detection</h3>
+              <p>Collected laparoscopic surgery video data, annotated uterine regions in Roboflow, and trained an RF-DETR-based object detection model for surgical vision support.</p>
+              <div class="tag-row">
+                <span>Roboflow</span><span>RF-DETR</span><span>CV</span>
+              </div>
+              <div class="metric-row">
+                <span>83% mAP@50</span><span>96% Precision</span>
+              </div>
+              <a class="text-link" href="#contact">View Project</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal fade-left">
+            <div class="project-icon">💡</div>
+            <div class="project-body">
+              <h3>Smart Light Automation</h3>
+              <p>Built an Arduino-based sensor automation system that uses PIR and light sensors to regulate lighting based on motion and environmental conditions.</p>
+              <div class="tag-row">
+                <span>Arduino</span><span>Sensors</span><span>Embedded</span>
+              </div>
+              <a class="text-link" href="#contact">View Project</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="achievements" class="section-shell achievements-shell">
+        <div class="section-heading reveal fade-up">
+          <p class="eyebrow">Achievements</p>
+          <h2>Milestones shaped by persistence and growth.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal fade-right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <h3>IBM Agentic AI Certificate</h3>
+              <p>I completed the IBM Agentic AI certification after exploring the evolution of AI from rule-based systems to Generative AI and now Agentic AI. The course covered ReAct and ReWoo architectures, tools and memory in AI agents, RAG, Flowise-based chatbots, multi-agent orchestration, and hands-on implementation with LangChain, Ollama, FAISS, and RAG. My favorite part was learning by doing through labs and assignments, and I’m currently building the DevPulse capstone around MCP, LangGraph, ReAct agents, A2A, and the GitHub REST API.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal fade-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <h3>Research Papers under Review</h3>
+              <p>Contributed to two research papers currently under review: one on fake news detection with explainable AI, and another on a PINN-based hydrological flood and XGBoost-based landslide prediction model for Himachal Pradesh.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal fade-right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <h3>Software Engineering Aspirant</h3>
+              <p>Building strong foundations in scalable systems, clean engineering practices, and thoughtful product development.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal fade-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <h3>Academic Performance & Leadership</h3>
+              <p>Maintained a 9.35 CGPA while contributing as a student leader and co-secretary in academic and community activities.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section-shell skills-shell">
+        <div class="section-heading reveal fade-up">
+          <p class="eyebrow">Skills</p>
+          <h2>Comfortable across research, engineering, and design.</h2>
+        </div>
+
+        <div class="skill-group reveal fade-up">
+          <h3>Programming</h3>
+          <div class="pill-row">
+            <span class="skill-pill">Python</span><span class="skill-pill">Java</span><span class="skill-pill">C++</span><span class="skill-pill">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal fade-up">
+          <h3>Web</h3>
+          <div class="pill-row">
+            <span class="skill-pill">HTML</span><span class="skill-pill">CSS</span><span class="skill-pill">JavaScript</span><span class="skill-pill">React</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal fade-up">
+          <h3>AI</h3>
+          <div class="pill-row">
+            <span class="skill-pill">Machine Learning</span><span class="skill-pill">Deep Learning</span><span class="skill-pill">Computer Vision</span><span class="skill-pill">BERT</span><span class="skill-pill">PINN</span><span class="skill-pill">XGBoost</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal fade-up">
+          <h3>Tools</h3>
+          <div class="pill-row">
+            <span class="skill-pill">Git</span><span class="skill-pill">GitHub</span><span class="skill-pill">Roboflow</span><span class="skill-pill">VS Code</span><span class="skill-pill">Figma</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="beyond" class="section-shell beyond-shell">
+        <div class="section-heading reveal fade-up">
+          <p class="eyebrow">Beyond Code</p>
+          <h2>What drives me beyond the screen.</h2>
+        </div>
+
+        <div class="passion-grid">
+          <article class="passion-card glass-card reveal fade-up">
+            <h3>Software Engineering</h3>
+            <p>Building clean systems that are maintainable, resilient, and delightful to use.</p>
+          </article>
+          <article class="passion-card glass-card reveal fade-up">
+            <h3>Artificial Intelligence</h3>
+            <p>Exploring models, reasoning, and human-centered intelligence with curiosity.</p>
+          </article>
+          <article class="passion-card glass-card reveal fade-up">
+            <h3>Research</h3>
+            <p>Turning questions into experiments and insights into meaningful progress.</p>
+          </article>
+          <article class="passion-card glass-card reveal fade-up">
+            <h3>UI/UX</h3>
+            <p>Crafting experiences that feel clear, polished, and genuinely intuitive.</p>
+          </article>
+          <article class="passion-card glass-card reveal fade-up">
+            <h3>Design</h3>
+            <p>Believing that strong systems are as much about feel as function.</p>
+          </article>
+          <article class="passion-card glass-card reveal fade-up">
+            <h3>Open Source</h3>
+            <p>Learning in public and contributing to ideas that can grow beyond one person.</p>
+          </article>
+          <article class="passion-card glass-card reveal fade-up">
+            <h3>Problem Solving</h3>
+            <p>Breaking complexity down into elegant, testable steps.</p>
+          </article>
+          <article class="passion-card glass-card reveal fade-up">
+            <h3>Continuous Learning</h3>
+            <p>Staying energized by new tools, methods, and perspectives.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="design" class="section-shell design-shell">
+        <div class="section-heading reveal fade-up">
+          <p class="eyebrow">Design</p>
+          <h2>A collection of visual ideas and thoughtful interfaces.</h2>
+        </div>
+
+        <div class="gallery masonry">
+          <article class="design-card glass-card reveal fade-up" data-title="Board Member Design" data-category="Community Branding" data-preview="A polished visual for board members and community engagement.">
+            <img class="design-thumb" src="design%20works/OUR%20BOARD%20MEMBERS.png" alt="Board member design preview" />
+            <div class="design-meta">
+              <h3>Board Member Design</h3>
+              <p>Community Branding</p>
+              <a href="#" class="text-link">View Full Design</a>
+            </div>
+          </article>
+          <article class="design-card glass-card reveal fade-up" data-title="Hackathon Identity" data-category="Event Design" data-preview="A modern poster concept crafted for a student-led hackathon experience.">
+            <img class="design-thumb" src="design%20works/ID%20card%20template%20for%20hackathon.png" alt="Hackathon identity preview" />
+            <div class="design-meta">
+              <h3>Hackathon Identity</h3>
+              <p>Event Design</p>
+              <a href="#" class="text-link">View Full Design</a>
+            </div>
+          </article>
+          <article class="design-card glass-card reveal fade-up" data-title="Diotima of Mantinea" data-category="Visual Illustration" data-preview="A conceptual poster composition with an expressive and thoughtful aesthetic.">
+            <img class="design-thumb" src="design%20works/Diotima%20of%20Mantinea.png" alt="Diotima of Mantinea design preview" />
+            <div class="design-meta">
+              <h3>Diotima of Mantinea</h3>
+              <p>Visual Illustration</p>
+              <a href="#" class="text-link">View Full Design</a>
+            </div>
+          </article>
+          <article class="design-card glass-card reveal fade-up" data-title="Faculty Coordinator Poster" data-category="Campus Design" data-preview="A clean and structured visual for faculty coordinator recognition.">
+            <img class="design-thumb" src="design%20works/Faculty%20Coordinator%20Student%20Coordinators.png" alt="Faculty coordinator poster preview" />
+            <div class="design-meta">
+              <h3>Faculty Coordinator Poster</h3>
+              <p>Campus Design</p>
+              <a href="#" class="text-link">View Full Design</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section-shell contact-section">
+        <div class="contact-card glass-card reveal fade-up">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something sharp, useful, and memorable.</h2>
+          <p>Open to conversations around AI research, machine learning projects, software engineering, and meaningful product work.</p>
+          <div class="contact-links">
+            <a href="mailto:guptamouli14@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/guptamouli14/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.github.com/guptamouli14" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+          </div>
+          <a class="btn btn-primary" href="mailto:guptamouli14@gmail.com">Start a conversation</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Designed and developed by Mouli Gupta</p>
+      <span class="signature">Mouli</span>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">↑</button>
+
+    <div class="lightbox" aria-hidden="true">
+      <div class="lightbox-panel">
+        <button class="lightbox-close" aria-label="Close preview">×</button>
+        <div class="lightbox-body">
+          <img class="lightbox-thumb" src="" alt="" />
+          <div class="lightbox-copy">
+            <h3></h3>
+            <p class="lightbox-category"></p>
+            <p class="lightbox-preview"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
